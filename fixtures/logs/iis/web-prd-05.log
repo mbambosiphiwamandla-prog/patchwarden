@@ -1,0 +1,10 @@
+#Software: Microsoft Internet Information Services 10.0
+#Version: 1.0
+#Fields: date time s-computername s-ip cs-method cs-uri-stem cs-uri-query s-port cs-username c-ip cs(User-Agent) sc-status sc-substatus sc-win32-status time-taken
+2026-12-14 02:31:01 WEB-PRD-05 10.20.4.15 GET /default.aspx - 443 - 192.0.2.140 Mozilla/5.0 500 0 0 902
+2026-12-14 02:31:12 WEB-PRD-05 10.20.4.15 GET /default.aspx - 443 - 192.0.2.140 Mozilla/5.0 500 0 0 884
+2026-12-14 02:31:28 WEB-PRD-05 10.20.4.15 GET /default.aspx - 443 - 192.0.2.140 Mozilla/5.0 500 0 0 911
+2026-12-14 02:31:44 WEB-PRD-05 10.20.4.15 GET /default.aspx - 443 - 192.0.2.140 Mozilla/5.0 500 0 0 877
+2026-12-14 02:32:03 WEB-PRD-05 10.20.4.15 GET /default.aspx - 443 - 192.0.2.140 Mozilla/5.0 500 0 0 934
+2026-12-14 02:32:20 WEB-PRD-05 10.20.4.15 GET /default.aspx - 443 - 192.0.2.140 Mozilla/5.0 500 0 0 899
+2026-12-14 02:33:02 WEB-PRD-05 10.20.4.15 GET /health.aspx - 443 - 10.20.9.5 Mozilla/5.0 200 0 0 31

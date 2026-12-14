@@ -1,0 +1,19 @@
+{
+  "hosts": {
+    "WEB-PRD-01": {"state": "PENDING_REBOOT", "priority": "P0", "rules": ["PW-HOST-001", "PW-HOST-002", "PW-HOST-004", "PW-REQ-001", "PW-REQ-002", "PW-REQ-004"]},
+    "WEB-PRD-02": {"state": "PATCHED", "priority": "P2", "rules": ["PW-REQ-001", "PW-REQ-002", "PW-REQ-003"]},
+    "WEB-PRD-03": {"state": "VULNERABLE", "priority": "P1", "rules": []},
+    "APP-INT-01": {"state": "PATCHED", "priority": "P2", "rules": ["PW-REQ-002"]},
+    "LEGACY-APP-02": {"state": "VULNERABLE", "priority": "P1", "rules": []},
+    "WEB-DMZ-04": {"state": "UNKNOWN", "priority": "P2", "rules": []},
+    "EDGE-PROXY-01": {"state": "NOT_APPLICABLE", "priority": "P3", "rules": []},
+    "FILE-SRV-01": {"state": "NOT_APPLICABLE", "priority": "P3", "rules": []},
+    "WEB-PRD-05": {"state": "PATCHED", "priority": "P0", "rules": ["PW-HOST-003", "PW-HOST-004", "PW-REQ-005"]},
+    "WEB-PRD-06": {"state": "UNKNOWN", "priority": "P2", "rules": []},
+    "TEST-WEB-07": {"state": "PATCHED", "priority": "P3", "rules": []},
+    "WEB-PRD-08": {"state": "VULNERABLE", "priority": "P1", "rules": []}
+  },
+  "summary": {
+    "by_priority": {"P0": 2, "P1": 3, "P2": 4, "P3": 3}
+  }
+}

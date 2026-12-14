@@ -1,0 +1,5 @@
+{"ts":"2026-12-13T21:14:38Z","host":"WEB-PRD-01","event":"process_start","parent":"C:\\Windows\\System32\\inetsrv\\w3wp.exe","image":"C:\\Windows\\Microsoft.NET\\Framework64\\v4.0.30319\\vbc.exe","user":"IIS APPPOOL\\DefaultAppPool"}
+{"ts":"2026-12-13T21:14:40Z","host":"WEB-PRD-01","event":"image_load","parent":"C:\\Windows\\System32\\inetsrv\\w3wp.exe","image":"C:\\Windows\\Microsoft.NET\\Framework64\\v4.0.30319\\Temporary ASP.NET Files\\root\\4f1c9a2e\\App_Web_default.aspx.cdcab7d2.dll","user":"IIS APPPOOL\\DefaultAppPool"}
+{"ts":"2026-12-13T21:15:06Z","host":"WEB-PRD-01","event":"file_create","parent":"C:\\Windows\\System32\\inetsrv\\w3wp.exe","image":"","path":"C:\\inetpub\\wwwroot\\uploads\\profile.aspx","user":"IIS APPPOOL\\DefaultAppPool"}
+{"ts":"2026-12-14T02:33:47Z","host":"WEB-PRD-05","event":"process_start","parent":"C:\\Windows\\System32\\inetsrv\\w3wp.exe","image":"C:\\Windows\\System32\\cmd.exe","user":"IIS APPPOOL\\DefaultAppPool"}
+{"ts":"2026-12-14T02:34:10Z","host":"WEB-PRD-05","event":"file_create","parent":"C:\\Windows\\System32\\inetinfo.exe","image":"","path":"C:\\inetpub\\wwwroot\\media\\cache.aspx","user":"IIS APPPOOL\\DefaultAppPool"}
